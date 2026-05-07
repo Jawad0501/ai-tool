@@ -1,0 +1,18 @@
+[project]
+name = "feature-agent"
+version = "0.1.0"
+description = "Agentic CLI for feature development with sub-agent orchestration"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+feature-agent = "feature_agent.cli:app"
+fa = "feature_agent.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
